@@ -1,0 +1,3 @@
+# One extension per line: store URL or 32-letter id, then a comma and the group.
+# Lines starting with # are ignored. Example (replace with real extensions):
+# https://chromewebstore.google.com/detail/some-extension/abcdefghijklmnopabcdefghijklmnop, translators

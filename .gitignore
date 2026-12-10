@@ -1,0 +1,6 @@
+extensions/
+results*/
+ids.txt
+__pycache__/
+*.pyc
+venv/
